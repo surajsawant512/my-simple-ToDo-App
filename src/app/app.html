@@ -1,0 +1,20 @@
+<div class="todoapp">
+  <h1>my todo list</h1>
+
+  <div class="todoinput">
+    <input type="text" placeholder="add a new task" [(ngModel)]="task">
+    <button (click)="add()">Add</button>
+  </div>
+  <ul class="todo list">
+    @for (item of todolist; track $index) {
+    <li class="todo item">
+      <input type="checkbox">
+      <span style="text-wrap: wrap;">{{item}}</span>
+      <div class="action">
+        <button (click)="edit($index)">Edit</button>
+        <button (click)="delet($index)">Remove</button>
+      </div>
+    </li>
+    }
+  </ul>
+</div>

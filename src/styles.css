@@ -1,0 +1,112 @@
+/* Overall App Container */
+.todoapp {
+    max-width: 400px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Heading */
+.todoapp h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Input Section */
+.todoinput {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.todoinput input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.todoinput button {
+    padding: 10px 15px;
+    font-size: 15px;
+    background-color: #27ae60;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.todoinput button:hover {
+    background-color: #1e874b;
+}
+
+/* Task List */
+ul.todo.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li.todo.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f9f9f9;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+li.todo.item input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+li.todo.item span {
+    flex: 1;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Actions (Edit / Remove) */
+.action {
+    display: flex;
+    gap: 8px;
+}
+
+.action button {
+    padding: 6px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.action button:first-child {
+    background-color: #f39c12;
+    color: #fff;
+}
+
+.action button:first-child:hover {
+    background-color: #d78b0b;
+}
+
+.action button:last-child {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+.action button:last-child:hover {
+    background-color: #c0392b;
+}
